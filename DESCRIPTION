@@ -1,11 +1,11 @@
 Package: gday
-Title: What the Package Does (One Line, Title Case)
+Title: Change the way R greets you
 Version: 0.0.0.9000
 Authors@R: 
-    person("First", "Last", , "first.last@example.com", role = c("aut", "cre"))
-Description: What the package does (one paragraph).
-License: `use_mit_license()`, `use_gpl3_license()` or friends to pick a
-    license
+    person("Adam", "Gruer", , "adamgruer@icloud.com", role = c("aut", "cre"))
+Description: Change the prompt of oyur R session to a randomly drawn sample.  Add to oyur .rprofile for a new greeting each R session.
+Add oyur own greetings.
+License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 RoxygenNote: 7.0.0
