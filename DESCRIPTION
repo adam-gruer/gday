@@ -3,12 +3,11 @@ Title: Change the way R greets you
 Version: 0.0.0.9000
 Authors@R: 
     person("Adam", "Gruer", , "adamgruer@icloud.com", role = c("aut", "cre"))
-Description: Change the prompt of oyur R session to a randomly drawn sample.  Add to oyur .rprofile for a new greeting each R session.
-Add oyur own greetings.
+Description: Change the prompt of oyur R session to a randomly drawn sample.  Add to oyur .rprofile for a new greeting each R session. Add your own greetings.
 License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
-RoxygenNote: 7.0.0
 Depends: 
     R (>= 3.5)
 LazyData: true
+Config/roxygen2/version: 8.1.1
