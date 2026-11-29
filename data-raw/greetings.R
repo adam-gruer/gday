@@ -5,7 +5,8 @@ greetings <- c(
   "AaaaRRRGH !",
    "Greetings, Professor Falken #",
 "Backpack, backpack!",
-"Oook?"
+"Oook?",
+"Time to🐸"
 )
 
 usethis::use_data(greetings, overwrite = TRUE)
