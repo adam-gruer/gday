@@ -9,6 +9,6 @@
 #' use_gday()
 use_gday <- function(...){
     cat("Include this code in .Rprofile to get a new greeting each R session")
-    cat("\n    if (interactive()) {\n      suppressMessages(require('gday'))\n  change_prompt() \n  }")
+    cat("\n    if (interactive()) {\n      suppressMessages(require('gday'))\n  gday() \n  }")
     edit_r_profile("user")
 }

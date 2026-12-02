@@ -30,7 +30,7 @@ remotes::install_github("adam-gruer/gday")
 
 ``` r
 library(gday)
-change_prompt()
+gday()
 ```
 
 
